@@ -1,0 +1,18 @@
+# Secrets: real keys live only in a local .env, never in git
+.env
+.env.*
+!.env.example
+
+# Runtime files the bot writes (trade history and account state stay local)
+trade_journal.json
+bot_state.json
+backtest_results.json
+bot_output.log
+bot.lock
+*.log
+
+# Python build output
+__pycache__/
+*.pyc
+.venv/
+venv/
